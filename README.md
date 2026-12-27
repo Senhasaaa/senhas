@@ -1,16 +1,19 @@
-# Senhas
+# Senhas Open-Source Toolkit
 
-Open-source repository maintained by Senhas Wijelath (`Senhasaaa`).
+Public open-source repository maintained by **Senhas Wijelath** (`Senhasaaa`).
 
-## Overview
-Add a short description of what this project or tool does.
+## What's Inside
+- Desktop UI prototypes & utilities (Python / CustomTkinter)
+- Web & catalog helper scripts (HTML, CSS, JavaScript)
+- Documentation and reference notes
 
-## Features
-- Feature 1
-- Feature 2
+## Project Structure
+- `src/` — Source code and scripts
+- `docs/` — Project notes and guides
+- `LICENSE` — MIT License
 
-## Usage
-Add setup or usage instructions here.
-
-## License
-MIT License
+## Setup & Usage
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Senhasaaa/senhas.git](https://github.com/Senhasaaa/senhas.git)
+   cd senhas
